@@ -1,0 +1,15 @@
+<HTML>
+    <head>
+    <title>REGISTRATION SUCCESSFUL</title>
+    <style>
+        *{
+            background-color: blueviolet;
+            padding:8%;
+        }
+
+    </style>
+</head>
+<BODY>
+    <h1>REGISTRATION SUCCESSFUL</h1>
+</BODY>
+</HTML>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>REGISTRATION FORM</title>
+    <style>
+         body{
+    background-color:#7c68b8;
+    justify-content: center;
+    padding-left: 35%;
+
+        }
+        
+        #username{
+             height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+            border-radius: 10px;
+        }
+        #rollno{
+             height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+            border-radius: 10px;
+        }
+        #college{
+             height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+            border-radius: 10px;
+        }
+        #email{
+             height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+           border-radius: 10px;
+        }
+        #password{
+             height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+           border-radius: 10px;
+        }
+        #confirmpassword{
+           height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+           border-radius: 10px;
+        }
+        #mobile{
+           height: 20px;
+           width: 180px;
+           background-color: rgb(157, 230, 230);
+           border-radius: 10px;
+        }
+        #h1{
+            justify-content: center;
+            align-items: center;
+            padding-right: -5%;
+        }
+        .submit-button{
+            background-color: orangered;
+        }
+        .reset{
+            background-color: orangered;
+        }
+        .form-box{
+            background-color: #5a419e;
+            width: 30%;
+            text-align:center ;
+        }
+        .container{
+            height:90%;
+        }
+       
+    </style>
+</head>
+<body>
+  <header>
+    <h1 id="h1">REGISTRATION FORM</h1>
+   </header>
+   <main>
+    <section>
+<div class="container">
+<form class="form-box" onsubmit="return validateForm()">
+
+    
+        <label for="usernmae">USER NAME:</label><br>
+        <input type="text" id="username" name="username" pattern="[a-zA-Z]+" placeholder="Enter Name" required>
+        <div id="userError" class="userError"></div> 
+
+    
+        <label for="rollno">ROLL No:</label><br>
+        <input type="text" id="rollno" name="rollno" pattern="[A-Za-z0-9]+"  placeholder="Enter Roll No" required>
+        
+
+    <div>
+        <label for="college">COLLEGE NAME:</label><br>
+        <input type="text" id="college" name="college" placeholder="Enter College Name" required>
+    </div>
+
+    <div>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter EMAIL" required>
+    </div>
+     <div>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+    </div>
+     <div>
+        <label for="confirmpassword">Confirm Password:</label><br>
+        <input type="password" id="confirmpassword" name="Confirm Password" placeholder="Confirm Password" required
+        pattern=".{6,}" title="Password must be atleast 6 Characters">
+    </div>
+
+    <div>
+        <label for="mobile">MOBILE No:</label><br>
+        <input type="tel" id="mobile" name="mobile" placeholder="Enter Mobile No" required>
+    </div>
+    <br>
+     
+
+    <button class="submit-button" type="submit">SUBMIT</button>
+
+    <button class="reset" type="reset" value="reset">RESET</button>
+    <script>
+function validateForm() {
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmpassword").value;
+
+    // Password match check
+    if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return false; // stop form submission
+    }
+
+    // If everything is valid
+    window.location.href = "RegistrationSuccessful.html";
+    return false; // prevent default form submit
+}
+</script>
+
+</form>
+
+</section>
+</div>
+</main>
+<footer>
+    <p> &copy: 2026 My Website</p>
+</footer>
+</body>
+</html>
